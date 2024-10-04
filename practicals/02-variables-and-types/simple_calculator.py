@@ -9,7 +9,15 @@ if __name__ == "__main__":
     number1 = int(input("Enter first number: "))
     number2 = int(input("Enter second number: "))
 
+    operator = input("please enter operator:+, -, *, / ")
 
-    print(f"addition: {number1 + number2}"f" subtraction: {number1 - number2}"f" multiplication {number1 * number2}"f" division {number1 / number2}")
-    print(type(number1))
+    if operator == "+":
+        print(number1 + number2)
+    elif operator == "-":
+        print(number1 - number2)
+    elif operator == "*":
+        print(number1 * number2)
+    elif operator == "/":
+        print(number1 / number2)
+
 
