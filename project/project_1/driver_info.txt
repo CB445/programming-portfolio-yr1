@@ -1,0 +1,19 @@
+HAM,Mercedes,44,Lewis Hamilton
+VER,Red Bull Racing,1,Max Verstappen
+LEC,Ferrari,16,Charles Leclerc
+PER,Red Bull Racing,11,Sergio Perez
+SAI,Ferrari,55,Carlos Sainz
+NOR,McLaren,4,Lando Norris
+ALO,Aston Martin,14,Fernando Alonso
+RUS,Mercedes,63,George Russell
+PIA,McLaren,81,Oscar Piastri
+OCO,Alpine,31,Esteban Ocon
+GAS,Alpine,10,Pierre Gasly
+BOT,Alfa Romeo,77,Valtteri Bottas
+ZHO,Alfa Romeo,24,Guanyu Zhou
+TSU,AlphaTauri,22,Yuki Tsunoda
+RIC,AlphaTauri,3,Daniel Ricciardo
+HUL,Haas,27,Nico Hulkenberg
+MAG,Haas,20,Kevin Magnussen
+ALB,Williams,23,Alexander Albon
+SAR,Williams,2,Logan Sargeant
