@@ -1,0 +1,14 @@
+{
+    "keywords": {
+        "coffee": ["The campus coffee bar is open from 8 AM to 6 PM.", "You can grab a coffee at the main library or the student center."],
+        "admissions": ["Admissions office is open from 9 AM to 5 PM on weekdays.", "You can contact admissions at admissions@poppleton.edu."],
+        "library": ["The library is open 24/7 for students!", "You can find all library services online at our website."],
+        "fees": ["Tuition fees depend on your program. Check our website for detailed info.", "The finance office can help with fee-related questions."]
+    },
+    "random_responses": [
+        "I'm not sure about that, but I can help with other queries!",
+        "Could you clarify that for me?",
+        "Interesting question! Let me look into that.",
+        "I'm here to help, ask me anything about Poppleton!"
+    ]
+}
